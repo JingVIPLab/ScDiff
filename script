@@ -1,0 +1,3 @@
+<script>start("/Users/liuwenxuan/Desktop/ScDiff/script/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("install.sh","install.sh",0,1661,"1.6 kB",1779329631,"2026/5/21 10:13:51");</script>
